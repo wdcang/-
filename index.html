@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的仓</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <button class="collapse-toggle collapse-toggle-top" id="collapseToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <div class="logo-section">
+                    <a href="#" class="logo">
+                        <img src="indexlog.jpg" alt="Logo" class="logo-img">
+                        <div class="logo-slogan-main">
+                            <p class="slogan-main-line top-line ">     发现好用的</p>
+                          
+                            <p class="slogan-main-line highlight ">都存在我的仓</p>
+                        </div>
+                    </a>
+                    <div class="logo-slogan">
+                        <p class="slogan-desc">你的专属免费资源仓库</p>
+                        <p class="slogan-tags">「免费资源 | 实用工具 | 一站式搜索」</p>
+                    </div>
+                </div>
+                <button class="close-sidebar" id="closeSidebar">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="nav-divider"></div>
+            <ul class="nav-menu">
+                <li class="nav-item active">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">★</span>
+                        <span class="nav-text">本站推荐</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">🔥</span>
+                        <span class="nav-text">今日热点</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">🛠</span>
+                        <span class="nav-text">实用工具</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">🎮</span>
+                        <span class="nav-text">游戏娱乐</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">🛒</span>
+                        <span class="nav-text">购物商城</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">📚</span>
+                        <span class="nav-text">小说漫画</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">🎬</span>
+                        <span class="nav-text">视频资源</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">🎵</span>
+                        <span class="nav-text">音乐资源</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">🎓</span>
+                        <span class="nav-text">学习教育</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon">💼</span>
+                        <span class="nav-text">办公资源</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="sidebar-footer">
+                  <div class="footer-content">
+                    <a href="#" class="about-link">关于本站</a>
+                    <button class="collapse-toggle-bottom" id="collapseToggleBottom">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <main class="main-content">
+            <header class="top-bar">
+                <button class="menu-toggle" id="menuToggle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="搜索资源...">
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                </div>
+                <button class="theme-btn" id="themeToggle">
+                    <svg class="theme-icon dark-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="theme-icon light-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </header>
+            <div class="content-wrapper">
+                <section class="hero-section">
+                    <div class="hero-bg">
+                        <div class="hero-glow-1"></div>
+                        <div class="hero-glow-2"></div>
+                    </div>
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="title-line">探索科技的</span>
+                            <span class="title-line highlight">无限可能</span>
+                        </h1>
+                        <p class="hero-subtitle">精选优质资源，打造高效数字生活</p>
+                    </div>
+                </section>
+                <section class="features-grid">
+                    <div class="feature-card">
+                        <div class="card-icon">🚀</div>
+                        <h3 class="card-title">快速访问</h3>
+                        <p class="card-desc">一键直达您需要的资源</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-icon">🔒</div>
+                        <h3 class="card-title">安全可靠</h3>
+                        <p class="card-desc">所有链接经过严格筛选</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-icon">📱</div>
+                        <h3 class="card-title">移动优先</h3>
+                        <p class="card-desc">完美适配各种设备</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-icon">✨</div>
+                        <h3 class="card-title">持续更新</h3>
+                        <p class="card-desc">每日添加新的优质资源</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <div class="bottom-fixed-region" id="bottomFixedRegion">
+            <div class="bottom-region-inner">
+                <div class="bottom-logo-section">
+                    <img src="indexlog.jpg" alt="Logo" class="bottom-logo-img">
+                </div>
+                <div class="bottom-text-section">
+                    <p class="bottom-title">我的仓（wodicang）—— 你的一站式免费资源与工具收纳站。</p>
+                    <p class="bottom-desc">我们收录全网各类实用免费网站、工具与资源，聚合百度等多引擎搜索入口，帮你省去繁琐查找，一个页面高效触达所有好用工具与内容。无论是学习、工作还是娱乐，这里都能为你打开便捷上网的新方式。</p>
+                </div>
+                <div class="bottom-qr-section">
+                    <div class="qr-item">
+                        <img src="二维码.png" alt="打赏二维码" class="qr-code" id="qrReward">
+                        <p class="qr-text">扫码打赏，<span class="highlight-text">一分</span>也是爱，也是我继续前行的动力✨</p>
+                    </div>
+                    <div class="qr-item">
+                        <img src="公众号.jpg" alt="公众号二维码" class="qr-code" id="qrGzh">
+                        <p class="qr-text">关注公众号<br>「防丢失 | 提建议 | 谈合作」</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="qr-modal" id="qrModal">
+        <div class="qr-modal-content">
+            <span class="qr-modal-close" id="qrModalClose">&times;</span>
+            <img src="" alt="放大二维码" class="qr-modal-img" id="qrModalImg">
+        </div>
+    </div>
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const sidebarOverlay = document.getElementById('sidebarOverlay');
+        const menuToggle = document.getElementById('menuToggle');
+        const closeSidebar = document.getElementById('closeSidebar');
+         const collapseToggleBottom = document.getElementById('collapseToggleBottom');
+        const collapseToggle = document.getElementById('collapseToggle');
+        const navItems = document.querySelectorAll('.nav-item');
+        const themeToggle = document.getElementById('themeToggle');
+
+        function toggleSidebar() {
+            sidebar.classList.toggle('active');
+            sidebarOverlay.classList.toggle('active');
+        }
+
+        function toggleCollapse() {
+            sidebar.classList.toggle('collapsed');
+            updateBottomRegion();
+        }
+
+        menuToggle.addEventListener('click', toggleSidebar);
+        closeSidebar.addEventListener('click', toggleSidebar);
+        sidebarOverlay.addEventListener('click', toggleSidebar);
+        collapseToggle.addEventListener('click', toggleCollapse);
+        collapseToggleBottom.addEventListener('click', toggleCollapse);
+
+        navItems.forEach(item => {
+            item.addEventListener('click', function() {
+                navItems.forEach(i => i.classList.remove('active'));
+                this.classList.add('active');
+                if (window.innerWidth <= 768) {
+                    toggleSidebar();
+                }
+            });
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                sidebar.classList.remove('active');
+                sidebarOverlay.classList.remove('active');
+            }
+            updateBottomRegion();
+        });
+
+        // 更新底部区域位置
+        function updateBottomRegion() {
+            const bottomRegion = document.getElementById('bottomFixedRegion');
+            if (window.innerWidth >= 769) {
+                if (sidebar.classList.contains('collapsed')) {
+                    bottomRegion.style.left = '80px';
+                } else {
+                    bottomRegion.style.left = '280px';
+                }
+            } else {
+                bottomRegion.style.left = '0';
+            }
+        }
+
+
+
+        // 初始化底部区域位置
+        updateBottomRegion();
+
+        // 二维码点击放大功能
+        const qrReward = document.getElementById('qrReward');
+        const qrGzh = document.getElementById('qrGzh');
+        const qrModal = document.getElementById('qrModal');
+        const qrModalImg = document.getElementById('qrModalImg');
+        const qrModalClose = document.getElementById('qrModalClose');
+
+        function openQrModal(imgSrc) {
+            qrModalImg.src = imgSrc;
+            qrModal.classList.add('show');
+        }
+
+        function closeQrModal() {
+            qrModal.classList.remove('show');
+        }
+
+        qrReward.addEventListener('click', () => openQrModal(qrReward.src));
+        qrGzh.addEventListener('click', () => openQrModal(qrGzh.src));
+        qrModalClose.addEventListener('click', closeQrModal);
+        qrModal.addEventListener('click', (e) => {
+            if (e.target === qrModal) {
+                closeQrModal();
+            }
+        });
+
+        // 主题切换功能
+        function toggleTheme() {
+            document.body.classList.toggle('light-theme');
+            const isLight = document.body.classList.contains('light-theme');
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        }
+
+        themeToggle.addEventListener('click', toggleTheme);
+
+        // 初始化主题
+        function initTheme() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'light') {
+                document.body.classList.add('light-theme');
+            }
+        }
+
+        initTheme();
+    </script>
+</body>
+</html>
